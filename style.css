@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at top left, #4f46e5, #0f172a),
+        radial-gradient(circle at bottom right, #06b6d4, #020617);
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, .3);
+    text-align: center;
+}
+
+.heading {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.timeDisplay {
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin: 30px 0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+#start-btn {
+    background: #22c55e;
+    color: white;
+}
+
+#stop-btn {
+    background: #f59e0b;
+    color: white;
+}
+
+#restart-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.lap {
+    width: 55px;
+    height: 55px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #6366f1;
+    color: white;
+    padding: 0;
+}
+
+.lap i {
+    font-size: 26px;
+}
+
+#lapContainer {
+    margin-top: 25px;
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+#lapContainer::-webkit-scrollbar {
+    width: 5px;
+}
+
+#lapContainer::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, .3);
+    border-radius: 10px;
+}
+
+#lapContainer p {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255, 255, 255, .08);
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+
+    .timeDisplay {
+        font-size: 2.4rem;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+}
